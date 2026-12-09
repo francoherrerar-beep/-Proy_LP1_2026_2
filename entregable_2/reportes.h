@@ -27,9 +27,4 @@ void graficar_evolucion(const EstadoDia *historial,
                         int total_dias,
                         const ParametrosSuelo *suelo);
 
-/* Alias de compatibilidad con versiones anteriores del programa. */
-void graficar_evolucion_ascii(const EstadoDia *historial,
-                              int total_dias,
-                              const ParametrosSuelo *suelo);
-
 #endif // REPORTES_H
