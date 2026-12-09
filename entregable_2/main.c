@@ -242,7 +242,7 @@ int main(void) {
         res_umbral = calcular_indicadores(hist_umbral, total_dias, &suelo);
     }
 
-    // 5. Reportes en consola, graficas ASCII y exportacion a CSV (RF-08)
+    // 5. Reportes en consola, graficas RAYLIB y exportacion a CSV (RF-08)
     if (opcion == 1) {
         mostrar_resumen_estrategia("Riego Periodico Fijo", &res_fijo);
         printf("\n--- Evolucion de humedad (Riego Fijo) ---\n");
