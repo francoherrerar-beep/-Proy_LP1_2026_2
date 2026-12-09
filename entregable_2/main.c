@@ -246,14 +246,14 @@ int main(void) {
     if (opcion == 1) {
         mostrar_resumen_estrategia("Riego Periodico Fijo", &res_fijo);
         printf("\n--- Evolucion de humedad (Riego Fijo) ---\n");
-        graficar_evolucion_ascii(hist_fijo, total_dias, &suelo);
+        graficar_evolucion(hist_fijo, total_dias, &suelo);
         printf("\n");
         solicitar_y_exportar_csv("Riego Fijo", "resultados_fijo.csv",
                                  hist_fijo, total_dias, &res_fijo);
     } else if (opcion == 2) {
         mostrar_resumen_estrategia("Riego por Umbral", &res_umbral);
         printf("\n--- Evolucion de humedad (Riego por Umbral) ---\n");
-        graficar_evolucion_ascii(hist_umbral, total_dias, &suelo);
+        graficar_evolucion(hist_umbral, total_dias, &suelo);
         printf("\n");
         solicitar_y_exportar_csv("Riego por Umbral", "resultados_umbral.csv",
                                  hist_umbral, total_dias, &res_umbral);
@@ -262,10 +262,10 @@ int main(void) {
         mostrar_comparacion_consola(&res_fijo, &res_umbral);
 
         printf("\n--- Evolucion de humedad: Riego Periodico Fijo ---\n");
-        graficar_evolucion_ascii(hist_fijo, total_dias, &suelo);
+        graficar_evolucion(hist_fijo, total_dias, &suelo);
 
         printf("\n--- Evolucion de humedad: Riego por Umbral ---\n");
-        graficar_evolucion_ascii(hist_umbral, total_dias, &suelo);
+        graficar_evolucion(hist_umbral, total_dias, &suelo);
 
         printf("\n");
         solicitar_y_exportar_csv("Riego Fijo", "resultados_fijo.csv",
